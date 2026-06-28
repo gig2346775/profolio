@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popo Weyinmi Henry | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <nav>
+    <div class="logo">Popo Weyinmi Henry</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span class="highlight">Popo Weyinmi Henry</span></h1>
+      <p class="subtitle">3D Web Developer &amp; Creative Coder</p>
+      <p class="description">Building stunning, interactive 3D websites and digital experiences using HTML, CSS, and JavaScript.</p>
+      
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+          View My Work
+        </button>
+        <button class="btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+          Get In Touch
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+  <div class="about-content">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer specialized in creating immersive 3D websites and interactive web experiences using pure HTML, CSS, and JavaScript (with Three.js).</p>
+  </div>
+</section>
+
+  <section id="skills" class="section">
+    <h2>Skills &amp; Technologies</h2>
+    <div class="skills-grid">
+      <div class="skill-item">HTML5 &amp; CSS3</div>
+      <div class="skill-item">JavaScript (ES6+)</div>
+      <div class="skill-item">Three.js &amp; WebGL</div>
+      <div class="skill-item">3D Websites</div>
+      <div class="skill-item">Responsive Design</div>
+      <div class="skill-item">GSAP Animations</div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>3D Portfolio</h3>
+        <p>Immersive 3D personal portfolio website</p>
+      </div>
+      <div class="project-card">
+        <h3>Product Configurator</h3>
+        <p>Interactive 3D product visualization platform</p>
+      </div>
+      <div class="project-card">
+        <h3>Neon Experience</h3>
+        <p>Creative 3D landing page with smooth animations</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Let's Work Together</h2>
+    <p>Available for freelance projects and collaborations.</p>
+    <a href="mailto:Henrygodstime02@email.com" class="contact-email">your@email.com</a>
+    
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
